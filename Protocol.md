@@ -29,4 +29,4 @@ You can cancel an eval if it hasn't run yet y sending a cancel message for the p
 ## Protocol buffer data
 see [here](https://github.com/perlbot/evalserver-async/blob/master/lib/EvalServer/protocol.proto) for the protocol buffer file.
 
-All messages start from the type Packet, this is used as a crude Algebriac Data Type.  One, and only one of the following will be present.
+All messages start from the type Packet, this is used as a crude Algebriac Data Type.  It will contain only one actually sub-message.
